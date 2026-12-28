@@ -10,8 +10,8 @@
       "tag": "v0.1.0",
       "tarball_url": "https://codeload.github.com/HTPLorg/sqlite/tar.gz/refs/tags/v0.1.0",
       "sha256": "45399b88e3c565d80457fb82634e7989834d2136839159d55abd70e548d07924",
-      "signature": null,
-      "signing_key": null,
+      "signature": "agi1RmytIySWd0P0wo00MPdVg6q0vzKZ8/toMgEEMSUy26jwKrnof1YMhS4WKDisf4SGaCdI/kHJMNiM74HADg==",
+      "signing_key": "vxAthGJ0FNYq339H0nNwYjFmDwOaaaka6mW/KAh5vxg=",
       "yanked": false,
       "published_at": "2026-12-28T11:18:26.000Z"
     }
