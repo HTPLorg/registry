@@ -1,0 +1,19 @@
+{
+  "name": "html-forms",
+  "description": "HTML form building and validation.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/html-forms",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/html-forms/tar.gz/refs/tags/v0.1.1",
+      "sha256": "da68d2b3b81628c6c8803562916e0ff135c51f1029fb1e53b91e58821fc10652",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
