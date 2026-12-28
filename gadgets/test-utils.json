@@ -1,0 +1,19 @@
+{
+  "name": "test-utils",
+  "description": "Assertion helpers for HTPL test files.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/test-utils",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/test-utils/tar.gz/refs/tags/v0.1.1",
+      "sha256": "a4b7531e5d1af39becbf50e08a5a38aa65841ad4487cb92c878517219ae0aa40",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
