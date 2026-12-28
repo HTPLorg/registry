@@ -1,0 +1,19 @@
+{
+  "name": "config",
+  "description": "Dotenv-based configuration helper for HTPL programs.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/config",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/config/tar.gz/refs/tags/v0.1.1",
+      "sha256": "54c564f058e01541130f291f41bdc69ce33b8d228310d71e87eef541688eb604",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
