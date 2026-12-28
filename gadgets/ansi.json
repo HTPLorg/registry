@@ -1,0 +1,19 @@
+{
+  "name": "ansi",
+  "description": "Terminal colours and styles for HTPL programs.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/ansi",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/ansi/tar.gz/refs/tags/v0.1.1",
+      "sha256": "2727d66bd1ec210a3a3d6058be05ecc8bbfca9becf72e098ca5f7ab001da704a",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
