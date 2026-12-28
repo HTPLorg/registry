@@ -1,0 +1,19 @@
+{
+  "name": "markdown",
+  "description": "Markdown to HTML converter.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/markdown",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/markdown/tar.gz/refs/tags/v0.1.1",
+      "sha256": "ea4176e686f41954ecf547141be7293fba8d26f77eee62236785687e216c7be4",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
