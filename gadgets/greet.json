@@ -10,8 +10,8 @@
       "tag": "v0.1.1",
       "tarball_url": "https://codeload.github.com/HTPLorg/greet/tar.gz/refs/tags/v0.1.1",
       "sha256": "5ecd7c4b380aa05e73a0a55573a8bce932350467c6c3d8388fce0765e52a19e3",
-      "signature": null,
-      "signing_key": null,
+      "signature": "TfYtfFC+Qb8CCNiJwTwJCRx+zPaP19/KM6VpVtcFCI6QaSQCPiUElmBi7xb3mWNpQ513XkR6qyfdliQJhNm+AA==",
+      "signing_key": "vxAthGJ0FNYq339H0nNwYjFmDwOaaaka6mW/KAh5vxg=",
       "yanked": false,
       "published_at": "2026-12-28T11:18:26.000Z"
     },
@@ -19,8 +19,8 @@
       "tag": "v0.2.1",
       "tarball_url": "https://codeload.github.com/HTPLorg/greet/tar.gz/refs/tags/v0.2.1",
       "sha256": "020252030e03ef262a6b63cced5276242f15712892afb07d7651b5d7873e986c",
-      "signature": null,
-      "signing_key": null,
+      "signature": "HX6qRu8KgpH+rSmDWiWMyc3rfER6loms/sIpexPDsgrDL4JkHg74LQoehEIB6LIpMZo7zrYZ2qYgK/i88gm4Aw==",
+      "signing_key": "vxAthGJ0FNYq339H0nNwYjFmDwOaaaka6mW/KAh5vxg=",
       "yanked": false,
       "published_at": "2026-12-28T11:18:26.000Z"
     }
