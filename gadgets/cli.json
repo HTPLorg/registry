@@ -1,0 +1,19 @@
+{
+  "name": "cli",
+  "description": "Command-line argument parsing for HTPL programs.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/cli",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/cli/tar.gz/refs/tags/v0.1.1",
+      "sha256": "eb0dbab3914f6bc736d424eb6cc21d68dfb2224d4dc2e57d6c87ceb604d4e342",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
