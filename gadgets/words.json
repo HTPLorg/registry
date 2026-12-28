@@ -1,0 +1,19 @@
+{
+  "name": "words",
+  "description": "Word counting and reading time for HTPL programs.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/words",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/words/tar.gz/refs/tags/v0.1.1",
+      "sha256": "b0c09c29e8952b5a06ee76093e3dd180a93c7b315d2f4fb8fdc653d7a9b45b0d",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
