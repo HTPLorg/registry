@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T11:23:13.509Z",
+  "generated_at": "2026-12-28T11:29:13.392Z",
   "gadgets": {
-    "hello": {
-      "description": "Says hello using greet.",
-      "owner": "HyperText Programming Language",
-      "owner_type": "org",
-      "owner_id": "htpl",
-      "repo": "HTPLorg/hello",
-      "latest": "0.1.1",
-      "file": "gadgets/hello.json"
-    },
     "ansi": {
       "description": "Terminal colours and styles for HTPL programs.",
       "owner": "HyperText Programming Language",
@@ -64,6 +55,15 @@
       "repo": "HTPLorg/greet",
       "latest": "0.2.1",
       "file": "gadgets/greet.json"
+    },
+    "hello": {
+      "description": "Says hello using greet.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/hello",
+      "latest": "0.1.1",
+      "file": "gadgets/hello.json"
     },
     "html-forms": {
       "description": "HTML form building and validation.",
