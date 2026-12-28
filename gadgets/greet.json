@@ -1,0 +1,28 @@
+{
+  "name": "greet",
+  "description": "Friendly greetings for HTPL programs, with cheer.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/greet",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/greet/tar.gz/refs/tags/v0.1.1",
+      "sha256": "5ecd7c4b380aa05e73a0a55573a8bce932350467c6c3d8388fce0765e52a19e3",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    },
+    "0.2.1": {
+      "tag": "v0.2.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/greet/tar.gz/refs/tags/v0.2.1",
+      "sha256": "020252030e03ef262a6b63cced5276242f15712892afb07d7651b5d7873e986c",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
