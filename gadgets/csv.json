@@ -1,0 +1,19 @@
+{
+  "name": "csv",
+  "description": "CSV parse and stringify.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/csv",
+  "versions": {
+    "0.1.1": {
+      "tag": "v0.1.1",
+      "tarball_url": "https://codeload.github.com/HTPLorg/csv/tar.gz/refs/tags/v0.1.1",
+      "sha256": "758a6a3d6c9935e81772448ea4e5e0a75354e1f93859c967abfeaa52e392cf51",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
