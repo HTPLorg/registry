@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-23T15:19:30.389Z",
+  "generated_at": "2026-12-28T11:23:13.509Z",
   "gadgets": {
     "hello": {
       "description": "Says hello using greet.",
@@ -8,8 +8,125 @@
       "owner_type": "org",
       "owner_id": "htpl",
       "repo": "HTPLorg/hello",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "file": "gadgets/hello.json"
+    },
+    "ansi": {
+      "description": "Terminal colours and styles for HTPL programs.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/ansi",
+      "latest": "0.1.1",
+      "file": "gadgets/ansi.json"
+    },
+    "cli": {
+      "description": "Command-line argument parsing for HTPL programs.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/cli",
+      "latest": "0.1.1",
+      "file": "gadgets/cli.json"
+    },
+    "config": {
+      "description": "Dotenv-based configuration helper for HTPL programs.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/config",
+      "latest": "0.1.1",
+      "file": "gadgets/config.json"
+    },
+    "crypto": {
+      "description": "Hash and token helpers over sha256/md5 and seeded random.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/crypto",
+      "latest": "0.1.1",
+      "file": "gadgets/crypto.json"
+    },
+    "csv": {
+      "description": "CSV parse and stringify.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/csv",
+      "latest": "0.1.1",
+      "file": "gadgets/csv.json"
+    },
+    "greet": {
+      "description": "Friendly greetings for HTPL programs, with cheer.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/greet",
+      "latest": "0.2.1",
+      "file": "gadgets/greet.json"
+    },
+    "html-forms": {
+      "description": "HTML form building and validation.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/html-forms",
+      "latest": "0.1.1",
+      "file": "gadgets/html-forms.json"
+    },
+    "http-client": {
+      "description": "HTTP client over fetch(): get, post, get_json, post_json.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/http-client",
+      "latest": "0.1.1",
+      "file": "gadgets/http-client.json"
+    },
+    "markdown": {
+      "description": "Markdown to HTML converter.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/markdown",
+      "latest": "0.1.1",
+      "file": "gadgets/markdown.json"
+    },
+    "sqlite": {
+      "description": "SQLite embedded database: open, exec, query, close plus query_one, query_value, select_all, count, insert and transactions.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/sqlite",
+      "latest": "0.1.0",
+      "file": "gadgets/sqlite.json"
+    },
+    "test-utils": {
+      "description": "Assertion helpers for HTPL test files.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/test-utils",
+      "latest": "0.1.1",
+      "file": "gadgets/test-utils.json"
+    },
+    "time": {
+      "description": "Date formatting and arithmetic over the Phase 7 date builtins.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/time",
+      "latest": "0.1.1",
+      "file": "gadgets/time.json"
+    },
+    "words": {
+      "description": "Word counting and reading time for HTPL programs.",
+      "owner": "HyperText Programming Language",
+      "owner_type": "org",
+      "owner_id": "htpl",
+      "repo": "HTPLorg/words",
+      "latest": "0.1.1",
+      "file": "gadgets/words.json"
     }
   }
 }
