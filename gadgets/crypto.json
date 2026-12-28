@@ -10,8 +10,8 @@
       "tag": "v0.1.1",
       "tarball_url": "https://codeload.github.com/HTPLorg/crypto/tar.gz/refs/tags/v0.1.1",
       "sha256": "3335f08a734beb9af4a315d2161abbaff07126168d9f5a37b334b0bc55bf4a8e",
-      "signature": null,
-      "signing_key": null,
+      "signature": "mZsmsIrYOkIV0urtKfT4LiC75K4p82p8tw1fj/KpWnNXXE2Sc/CbKDqOG0FC4fth7TxdxfScttFraZkoyWYEBg==",
+      "signing_key": "vxAthGJ0FNYq339H0nNwYjFmDwOaaaka6mW/KAh5vxg=",
       "yanked": false,
       "published_at": "2026-12-28T11:18:26.000Z"
     }
