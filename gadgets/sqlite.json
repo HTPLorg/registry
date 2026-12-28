@@ -1,0 +1,19 @@
+{
+  "name": "sqlite",
+  "description": "SQLite embedded database: open, exec, query, close plus query_one, query_value, select_all, count, insert and transactions.",
+  "owner": "HyperText Programming Language",
+  "owner_type": "org",
+  "owner_id": "htpl",
+  "repo": "HTPLorg/sqlite",
+  "versions": {
+    "0.1.0": {
+      "tag": "v0.1.0",
+      "tarball_url": "https://codeload.github.com/HTPLorg/sqlite/tar.gz/refs/tags/v0.1.0",
+      "sha256": "45399b88e3c565d80457fb82634e7989834d2136839159d55abd70e548d07924",
+      "signature": null,
+      "signing_key": null,
+      "yanked": false,
+      "published_at": "2026-12-28T11:18:26.000Z"
+    }
+  }
+}
