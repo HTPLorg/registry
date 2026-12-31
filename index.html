@@ -9,7 +9,7 @@
 <title>Gadget Registry · HTPL</title>
 <link rel="canonical" href="https://registry.htpl.hvcrealm.com/">
 <style id="htpl-ui-style">
-/* Halo — the HTPL UI system (SPEC §26). One merged system: Tailwind-style utilities + shadcn-style components, HTPL-native. No Tailwind or shadcn code is shipped here; the class names follow the Tailwind shape and the component classes follow the shadcn shape, re-made for HTPL. This file is the source of truth: the UI_CSS constants in src/interpreter.ts and rust/src/interpreter.rs must hold these exact bytes, and htpl build emits them once per page as a style element with id htpl-ui-style when the page uses the system. Every class in this file is listed in docs/pages/ui-system.md; no undocumented classes. */
+/* Halo, the HTPL UI system. One merged system: Tailwind-style utilities + shadcn-style components, HTPL-native. No Tailwind or shadcn code is shipped here; the class names follow the Tailwind shape and the component classes follow the shadcn shape, re-made for HTPL. This file is the source of truth: the UI_CSS constants in src/interpreter.ts and rust/src/interpreter.rs must hold these exact bytes, and htpl build emits them once per page as a style element with id htpl-ui-style when the page uses the system. Every class in this file is listed in docs/pages/ui-system.md; no undocumented classes. */
 :root{--htpl-ui-background:#ffffff;--htpl-ui-foreground:#0a0a0a;--htpl-ui-primary:#111111;--htpl-ui-primary-foreground:#ffffff;--htpl-ui-secondary:#f4f4f5;--htpl-ui-secondary-foreground:#18181b;--htpl-ui-muted:#f4f4f5;--htpl-ui-muted-foreground:#71717a;--htpl-ui-accent:#f4f4f5;--htpl-ui-accent-foreground:#18181b;--htpl-ui-destructive:#dc2626;--htpl-ui-destructive-foreground:#ffffff;--htpl-ui-border:#e4e4e7;--htpl-ui-input:#e4e4e7;--htpl-ui-ring:#0a0a0a;--htpl-ui-card:#ffffff;--htpl-ui-card-foreground:#0a0a0a;--htpl-ui-radius:.5rem}
 @media (prefers-color-scheme:dark){:root{--htpl-ui-background:#09090b;--htpl-ui-foreground:#fafafa;--htpl-ui-primary:#fafafa;--htpl-ui-primary-foreground:#09090b;--htpl-ui-secondary:#27272a;--htpl-ui-secondary-foreground:#fafafa;--htpl-ui-muted:#27272a;--htpl-ui-muted-foreground:#a1a1aa;--htpl-ui-accent:#27272a;--htpl-ui-accent-foreground:#fafafa;--htpl-ui-destructive:#ef4444;--htpl-ui-destructive-foreground:#ffffff;--htpl-ui-border:#27272a;--htpl-ui-input:#27272a;--htpl-ui-ring:#fafafa;--htpl-ui-card:#09090b;--htpl-ui-card-foreground:#fafafa}}
 [data-theme="dark"]{--htpl-ui-background:#09090b;--htpl-ui-foreground:#fafafa;--htpl-ui-primary:#fafafa;--htpl-ui-primary-foreground:#09090b;--htpl-ui-secondary:#27272a;--htpl-ui-secondary-foreground:#fafafa;--htpl-ui-muted:#27272a;--htpl-ui-muted-foreground:#a1a1aa;--htpl-ui-accent:#27272a;--htpl-ui-accent-foreground:#fafafa;--htpl-ui-destructive:#ef4444;--htpl-ui-destructive-foreground:#ffffff;--htpl-ui-border:#27272a;--htpl-ui-input:#27272a;--htpl-ui-ring:#fafafa;--htpl-ui-card:#09090b;--htpl-ui-card-foreground:#fafafa}
@@ -203,14 +203,14 @@
 .htpl-ui-switch-label{display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;font-size:.875rem}.htpl-ui-switch{appearance:none;-webkit-appearance:none;width:2.5rem;height:1.5rem;border-radius:9999px;background-color:var(--htpl-ui-input);border:0;position:relative;cursor:pointer;transition:background-color .15s ease;margin:0;flex:none}.htpl-ui-switch::after{content:"";position:absolute;top:.25rem;left:.25rem;width:1rem;height:1rem;border-radius:9999px;background-color:var(--htpl-ui-background);transition:transform .15s ease}.htpl-ui-switch:checked{background-color:var(--htpl-ui-primary)}.htpl-ui-switch:checked::after{transform:translateX(1rem)}.htpl-ui-switch:disabled{opacity:.5;cursor:not-allowed}
 .htpl-ui-checkbox-label{display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;font-size:.875rem}.htpl-ui-checkbox{appearance:none;-webkit-appearance:none;width:1.25rem;height:1.25rem;border-radius:.25rem;border:1px solid var(--htpl-ui-input);background-color:var(--htpl-ui-background);position:relative;cursor:pointer;margin:0;flex:none}.htpl-ui-checkbox:checked{background-color:var(--htpl-ui-primary);border-color:var(--htpl-ui-primary)}.htpl-ui-checkbox:checked::after{content:"";position:absolute;left:.375rem;top:.125rem;width:.3rem;height:.625rem;border:solid var(--htpl-ui-primary-foreground);border-width:0 2px 2px 0;transform:rotate(45deg)}.htpl-ui-checkbox:disabled{opacity:.5;cursor:not-allowed}
 .htpl-ui-breadcrumb{font-size:.875rem}.htpl-ui-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}.htpl-ui-breadcrumb-item{color:var(--htpl-ui-muted-foreground)}.htpl-ui-breadcrumb-item:last-child{color:var(--htpl-ui-foreground);font-weight:500}.htpl-ui-breadcrumb-item+.htpl-ui-breadcrumb-item::before{content:"/";margin-right:.5rem;color:var(--htpl-ui-muted-foreground)}
-/* --- Responsive variants (SPEC §26.4): mobile-first min-width
+/* --- Responsive variants: mobile-first min-width
    prefixes sm 640px / md 768px / lg 1024px. Deliberately the
    same covered set at each breakpoint: display, flex, items,
    justify, grid-cols, width/max-width, type size/weight/leading/
    align, and the bounded spacing set (p/px/py/m/mx/my + gap).
    NOT responsive: colours, radius/border/shadow, hover:,
    position/z/ring/animate below, tracking-tight, truncate,
-   mx-auto, side-specific spacing (pt/pr/pb/pl/mt/mr/mb/ml) —
+   mx-auto, side-specific spacing (pt/pr/pb/pl/mt/mr/mb/ml).
    see docs/halo-css-notes.md for the justification. */
 @media (min-width:640px){
 .sm\:flex{display:flex}
@@ -585,8 +585,8 @@
    (p-12/m-12); the gap scale stopped at 8. Added so the site
    hero grid (3rem gap) can be expressed with Halo alone. */
 .gap-12{gap:3rem}
-/* --- Withheld utilities, added deliberately (SPEC §26.4):
-   position, z-index, ring, animate. Bounded sets only —
+/* --- Utilities not included:
+   position, z-index, ring, animate. Bounded sets only.
    no w-*/h-* sizes, no overflow-*, no inset-* beyond inset-0,
    no ring colours/offsets, no further animations. */
 .static{position:static}
@@ -612,7 +612,7 @@
 @keyframes htpl-ui-spin{to{transform:rotate(360deg)}}
 @keyframes htpl-ui-fade-in{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.animate-pulse,.animate-spin,.animate-fade-in{animation:none}}
-/* --- JS components (SPEC §26.5): tooltip, accordion, dropdown,
+/* --- JS components: tooltip, accordion, dropdown,
    toast, popover, pagination. Tooltip and accordion are pure CSS
    (:hover/:focus-within, <details>); dropdown, toast, and popover
    need UI_JS (src/interpreter.ts / rust/src/interpreter.rs),
