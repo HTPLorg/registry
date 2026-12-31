@@ -1124,7 +1124,7 @@ img {
   align-items: center;
   justify-content: center;
   gap: var(--ds-space-2);
-  min-height: 2.5rem;
+  min-height: 2.75rem;
   padding: 0 var(--ds-space-4);
   font: inherit;
   font-size: var(--ds-text-small);
@@ -2094,7 +2094,7 @@ body.ds-gated .ds-skip-link {
   .ds-card-links { display: flex; flex-wrap: wrap; gap: var(--ds-space-2) var(--ds-space-4); font-size: var(--ds-text-small); }
   .ds-copy-btn { margin-left: auto; }
   .ds-codeblock-head { display: flex; align-items: center; gap: var(--ds-space-2); }
-  .ds-codeblock-head .ds-btn { min-height: 2rem; padding: 0 var(--ds-space-2); font-size: var(--ds-text-caption); }
+  .ds-codeblock-head .ds-btn { min-height: 2.75rem; padding: 0 var(--ds-space-2); font-size: var(--ds-text-caption); }
   .ds-codeblock-head .ds-btn { background-color: transparent; border-color: var(--ds-on-primary); color: var(--ds-on-primary); }
   .ds-codeblock-head .ds-btn:hover { opacity: 0.85; }
   .ds-codeblock-head pre { min-width: 0; overflow-x: auto; }
@@ -2247,6 +2247,20 @@ body.ds-gated .ds-skip-link {
 
   function gadgetWord(n) { return n === 1 ? 'gadget' : 'gadgets'; }
 
+  // Descriptions come from each gadget's signed release metadata, so
+  // the page cleans internal wording for display instead of changing
+  // the signed data. The registry files stay exactly as synced.
+  function cleanDescription(text) {
+    return String(text || '')
+      .replace(/\bPhase \d+[a-z]?\s+/g, '')
+      .replace(/\s*\(SPEC \u00a7[0-9.]+\)/g, '')
+      .replace(/\bSPEC \u00a7[0-9.]+\b/g, '')
+      .replace(/\s+\u2014\s+/g, ', ')
+      .replace(/\u2014/g, '-')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  }
+
   function showLoadError(detail) {
     loadingEl.hidden = true;
     contentEl.hidden = true;
@@ -2265,7 +2279,8 @@ body.ds-gated .ds-skip-link {
       ? entry.file : 'gadgets/' + name + '.json';
     var repo = /^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(entry.repo || '') ? entry.repo : '';
     var repoUrl = repo ? 'https://github.com/' + repo : '';
-    var searchText = [name, entry.description || '', entry.owner || '', repo]
+    var description = cleanDescription(entry.description || '');
+    var searchText = [name, description, entry.owner || '', repo]
       .join(' ').toLowerCase();
     var ownerLabel = entry.owner || '';
     if (entry.owner_type) ownerLabel += ' (' + entry.owner_type + ')';
@@ -2280,7 +2295,7 @@ body.ds-gated .ds-skip-link {
       + (latest ? '<span class="ds-badge ds-badge-primary" title="Latest version">' + escapeHtml(latest) + ' (latest)</span>' : '<span class="ds-badge ds-badge-outline">No version listed</span>')
       + '</h3></div>'
       + '<div class="ds-card-body">'
-      + '<p class="ds-clamp-3" title="' + escapeHtml(entry.description || '') + '">' + escapeHtml(entry.description || 'No description.') + '</p>'
+      + '<p class="ds-clamp-3" title="' + escapeHtml(description) + '">' + escapeHtml(description || 'No description.') + '</p>'
       + '<dl class="ds-card-meta">'
       + '<div><dt>Owner</dt><dd>' + escapeHtml(ownerLabel || 'Not listed') + '</dd></div>'
       + '<div><dt>Repository</dt><dd>' + repoLink + '</dd></div>'
